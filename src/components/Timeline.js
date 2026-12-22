@@ -3,6 +3,12 @@ import '../CSS/Timeline.css';
 
 const timelineData = [
   {
+    date: 'December 2026 – Present',
+    title: 'System Administrator',
+    institution: 'SMHI',
+    description: ''
+  },
+  {
     date: 'Graduated June 2026',
     title: 'MSc Cybersecurity',
     institution: 'Högskolan Väst, Trollhättan',

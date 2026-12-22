@@ -510,7 +510,7 @@ const Chatbot = () => {
 
     // Cybersecurity specific
     if (message.includes('security') || message.includes('cyber') || message.includes('penetration') || message.includes('vulnerability')) {
-      return `Filmon specializes in Cybersecurity with focus on:\n\n${portfolioData.skills.cybersecurity.slice(0, 12).join(', ')}\n\nHe's currently pursuing his Master's Thesis on SOAR platforms and automated threat response!`;
+      return `Filmon specializes in System Administration and Cybersecurity, with focus on IAM, Linux infrastructure, automation, and secure IT operations.\n\nTechnical areas include:\n${portfolioData.skills.cybersecurity.slice(0, 12).join(', ')}.`;
     }
 
     // Programming languages

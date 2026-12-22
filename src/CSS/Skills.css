@@ -123,34 +123,110 @@
   color: var(--text-color);
 }
 
-/* Enhanced styling for the "About My Skills" description box */
+/* Terminal-style description panel */
 .description-box {
-  background: linear-gradient(135deg, color-mix(in srgb, var(--primary-color) 8%, var(--background-color)), color-mix(in srgb, var(--accent-color) 6%, var(--background-color)));
-  border: 2px solid rgba(14, 165, 164, 0.2);
-  border-radius: 12px;
-  padding: 20px !important;
-  box-shadow: 0 12px 32px rgba(2,6,23,0.08);
-  transition: all 280ms ease;
+  background: none;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
 }
 
-.description-box:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 20px 48px rgba(2,6,23,0.12);
-  border-color: rgba(14, 165, 164, 0.35);
+.skills-terminal {
+  background: color-mix(in srgb, var(--secondary-color) 88%, transparent);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 0;
+  overflow: hidden;
+  box-shadow: var(--box-shadow);
+  color: var(--light-text-color);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", "Courier New", monospace;
+}
+
+.skills-terminal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: color-mix(in srgb, var(--secondary-color) 75%, transparent);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.skills-terminal-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.skills-terminal-button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.skills-terminal-button.close { background: #ff5f56; }
+.skills-terminal-button.minimize { background: #ffbd2e; }
+.skills-terminal-button.expand { background: #27c93f; }
+
+.skills-terminal-title {
+  color: var(--muted-color);
+  font-size: 0.9rem;
+}
+
+.skills-terminal-body {
+  padding: 14px;
+  line-height: 1.55;
+  color: var(--light-text-color);
+}
+
+.skills-terminal-line {
+  margin-bottom: 4px;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.skills-terminal-prompt {
+  color: var(--primary-color);
+  margin-right: 8px;
+}
+
+.skills-terminal-output {
+  color: rgba(255, 255, 255, 0.88);
+  margin: 0 0 12px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.skills-terminal-tip {
+  color: var(--muted-color);
+  font-size: 12px;
+  margin: 10px 0 0;
+  font-family: inherit;
+}
+
+.skills-terminal-cursor {
+  display: inline-block;
+  width: 8px;
+  background: var(--primary-color);
+  color: transparent;
+  height: 14px;
+  margin-left: 6px;
+  vertical-align: middle;
+  animation: blink 1s steps(2,end) infinite;
 }
 
 .description-box h3 {
   font-size: 18px;
   font-weight: 700;
   color: var(--primary-color);
-  margin-bottom: 12px;
+  margin: 0 0 10px;
 }
 
 .description-box p {
   font-size: 15px;
-  line-height: 1.7;
+  line-height: 1.6;
   color: var(--text-color);
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .description-box p:last-child {
@@ -160,19 +236,18 @@
 .description-box p.muted {
   font-size: 13px;
   color: var(--muted-color);
-  font-style: italic;
-  margin-top: 8px;
+  font-style: normal;
+  margin-top: 6px;
 }
 
-/* Dark theme enhancements for description box */
-[data-theme="dark"] .description-box {
-  background: linear-gradient(135deg, rgba(14,165,164,0.08), rgba(124,58,237,0.06));
+[data-theme="dark"] .skills-terminal {
+  background: rgba(10, 14, 24, 0.96);
   border-color: rgba(255,255,255,0.08);
 }
 
-[data-theme="dark"] .description-box:hover {
-  border-color: rgba(255,255,255,0.15);
-  box-shadow: 0 20px 48px rgba(2,6,23,0.6);
+[data-theme="dark"] .skills-terminal-header {
+  background: rgba(255,255,255,0.03);
+  border-bottom-color: rgba(255,255,255,0.08);
 }
 
 [data-theme="dark"] .description-box h3 {

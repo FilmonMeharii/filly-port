@@ -2,7 +2,7 @@
 export const portfolioData = {
   personal: {
     name: "Filmon Mehari",
-    title: "MSc Student in Cybersecurity | Software Engineer",
+    title: "System Administrator | MSc Cybersecurity",
     location: "Gothenburg, Sweden",
     contact: {
       email: "filmonmehari08@gmail.com",
@@ -10,12 +10,12 @@ export const portfolioData = {
       github: "https://github.com/FilmonMeharii",
       portfolio: "https://filmonmeharii.github.io/filly-port/"
     },
-    summary: "Computer Science graduate currently pursuing an MSc in Cybersecurity. Focuses on applied system hardening and intrusion detection, with hands-on labs and projects across cloud and industrial control systems..."
+    summary: "System Administrator at SMHI working with IT Production and Infrastructure. Holds a Bachelor's degree in Software Engineering and a Master's degree in Cybersecurity, with a focus on IAM, Linux systems, automation, and secure IT operations."
   },
 
   skills: {
     cybersecurity: [
-      "Cloud Security", "IAM (Identity & Access Management)", "FortiGate / Fortinet", 
+      "Cloud Security", "IAM", "Microsoft Entra ID", "FortiGate / Fortinet", 
       "Splunk", "OpenVAS", "Tenable", "Proxmox", "nftables", "Fail2Ban",
       "Vulnerability scanning", "System hardening", "Network defense",
       "Azure", "Wazuh", "Elastic Security", "SOAR", "T-Pot Honeypot",
@@ -23,7 +23,7 @@ export const portfolioData = {
     ],
     programming: [
       "Python", "C++", "Java", "Kotlin", "Swift", "JavaScript",
-      "React", "Node.js", "SQL", "Bash"
+      "React", "Node.js", "SQL", "Bash", "Kerberos"
     ],
     ai: [
       "Deep Learning", "PyTorch", "Computer Vision", "YOLO", "OpenCV",
@@ -33,10 +33,16 @@ export const portfolioData = {
 
   experience: [
     {
+      role: "System Administrator",
+      company: "SMHI",
+      period: "Dec 2026 – Present",
+      description: "Working within IT Production and Infrastructure, with focus on system administration, identity infrastructure, authentication, access management, Linux systems, and secure IT operations."
+    },
+    {
       role: "Master Thesis",
       company: "Högskolan Väst",
-      period: "Jan 2026 – Present",
-      description: "Comparing how fast and accurately two open-source SOAR platforms (Shuffle vs Wazuh+Cortex+TheHive) can automatically block attacks detected by a FortiGate firewall and T-Pot honeypot."
+      period: "Jan 2026 – Jun 2026",
+      description: "Compared two open-source SOAR platforms (Shuffle vs Wazuh+Cortex+TheHive) for automated blocking of attacks detected by a FortiGate firewall and T-Pot honeypot."
     },
     {
       role: "Backend Developer (Student Project)",
@@ -78,7 +84,7 @@ export const portfolioData = {
     },
     {
       title: "Master's Thesis: Comparative Evaluation of Open-Source SOAR Tools with FortiGate Integration",
-      period: "Jan 2026 – Present",
+      period: "Jan 2026 – Jun 2026",
       description: "Compared Shuffle and Wazuh+Cortex+TheHive using 471,000+ real attacks from a honeypot and FortiGate 50G firewall. Wazuh was faster and more scalable; Shuffle was easier to use. FortiGate served as both data source and automated response target."
     },
     {
@@ -126,7 +132,7 @@ export const portfolioData = {
       focus: "Cloud Security, Network Security, Cyber-Physical Systems, Risk Management, Compliance"
     },
     {
-      degree: "BSc in Computer Science - Software Development and Mobile Platforms",
+      degree: "Bachelor of Science in Software Engineering",
       institution: "Jönköping University",
       period: "Aug 2022 – Jun 2025",
       focus: "Full-stack development, mobile platforms, algorithms, data structures"
@@ -150,13 +156,14 @@ export const portfolioData = {
   ],
 
   interests: [
-    "Threat Intelligence",
-    "Incident Response",
-    "System Hardening",
-    "ICS Security",
+    "IAM",
+    "IT Infrastructure",
+    "Linux Systems",
+    "System Administration",
+    "Automation",
+    "Cybersecurity",
     "Cloud Security",
-    "AI & Computer Vision",
-    "Software Engineering"
+    "SIEM / SOC"
   ]
 };
 

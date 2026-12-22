@@ -118,7 +118,7 @@ const Header = () => {
                     <div className='text-content'>
                         <h3>Hello, I'm</h3>
                         <h1>Filmon Mehari</h1>
-                        <h2>BSc Computer Science (2025) | MSc Cybersecurity (2026)</h2>
+                        <h2>BSc Software Engineering (2025) | MSc Cybersecurity (2026)</h2>
                         <div className="hero-actions">
                             <iframe
                                 className='tryhackme-badge'
